@@ -8,6 +8,6 @@ Live TapeOut $BEM miner leaderboard — real on-chain data from BNB Chain, no fa
 
 Open-source, built for the TapeOut community by @abtonmoy00.
 
-Live site: https://muse.ai/s/miner-leaderboard-live-uxm7hbtxtxhxjfi/GkjqvZclr7PAN-uITth9Qf3XBmt6UaQwKh5opp63ECE
+Live site: https://miner-leaderboard.pages.dev
 
 Fan-made community project. Not official TapeOut. No API keys or secrets — only public BNB Chain RPC reads.
